@@ -4,7 +4,7 @@
 
 **Versiune:** 2.2.3 · **Ultima actualizare:** 2026-11-22
 
-**Stare:** stabil · **Offline:** complet (un singur fișier; cele trei aplicații se lansează din linkuri)
+**Stare:** stabil · **Offline:** pagina-hub este un singur fișier și funcționează complet offline; aplicațiile 1D / 2D / 3D către care trimite sunt pagini separate, care se deschid online și cer conexiune
 
 Limbile interfeței: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

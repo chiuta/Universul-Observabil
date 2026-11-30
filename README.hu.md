@@ -4,7 +4,7 @@
 
 **Verzió:** 2.2.3 · **Utolsó frissítés:** 2026-11-22
 
-**Állapot:** stabil · **Offline:** teljes (egyetlen fájl; a három alkalmazás a hivatkozásokról indul)
+**Állapot:** stabil · **Offline:** a nyitóoldal egyetlen fájl, és teljesen offline működik; az 1D / 2D / 3D alkalmazások, amelyekre hivatkozik, külön oldalak, online nyílnak meg, és kapcsolatot igényelnek (MI-vel segített szöveg)
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

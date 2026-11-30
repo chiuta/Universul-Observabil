@@ -4,7 +4,7 @@
 
 **Version:** 2.2.3 · **Last updated:** 2026-11-22
 
-**Status:** stable · **Offline:** complete (a single file; the three apps are launched from the links)
+**Status:** stable · **Offline:** the hub page is a single file and works fully offline; the 1D / 2D / 3D apps it links to are separate pages that open online and need a connection
 
 Interface languages: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

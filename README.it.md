@@ -4,7 +4,7 @@
 
 **Versione:** 2.2.3 · **Ultimo aggiornamento:** 2026-11-22
 
-**Stato:** stabile · **Offline:** completo (un solo file; le tre app si avviano dai link)
+**Stato:** stabile · **Offline:** la pagina-hub è un solo file e funziona completamente offline; le app 1D / 2D / 3D a cui rimanda sono pagine separate che si aprono online e richiedono una connessione (testo assistito dall’IA)
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

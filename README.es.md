@@ -4,7 +4,7 @@
 
 **Versión:** 2.2.3 · **Última actualización:** 2026-11-22
 
-**Estado:** estable · **Sin conexión:** completo (un solo archivo; las tres aplicaciones se abren desde los enlaces)
+**Estado:** estable · **Sin conexión:** la página-hub es un solo archivo y funciona totalmente sin conexión; las aplicaciones 1D / 2D / 3D a las que enlaza son páginas independientes que se abren en línea y requieren conexión (texto asistido por IA)
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

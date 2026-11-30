@@ -4,7 +4,7 @@
 
 **Version :** 2.2.3 · **Dernière mise à jour :** 2026-11-22
 
-**État :** stable · **Hors ligne :** complet (un seul fichier ; les trois applications se lancent depuis les liens)
+**État :** stable · **Hors ligne :** la page-hub est un seul fichier et fonctionne entièrement hors ligne ; les applications 1D / 2D / 3D vers lesquelles elle renvoie sont des pages distinctes qui s’ouvrent en ligne et demandent une connexion (texte assisté par IA)
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

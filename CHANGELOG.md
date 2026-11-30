@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Nelansat — 2026-11-30
+
+- Clarificare în cele 8 README: eticheta „Offline: complet” spune acum explicit că pagina-hub funcționează complet offline, dar aplicațiile 1D / 2D / 3D către care trimite sunt pagini separate, deschise online (cer conexiune). Textele neromâne sunt asistate de IA. Codul aplicației nu s-a modificat.
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

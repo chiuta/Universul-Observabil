@@ -4,7 +4,7 @@
 
 **Version:** 2.2.3 · **Zuletzt aktualisiert:** 2026-11-22
 
-**Status:** stabil · **Offline:** vollständig (eine einzelne Datei; die drei Apps werden über die Links gestartet)
+**Status:** stabil · **Offline:** die Hub-Seite ist eine einzelne Datei und funktioniert vollständig offline; die verlinkten 1D- / 2D- / 3D-Apps sind eigene Seiten, die online geöffnet werden und eine Verbindung benötigen (KI-unterstützter Text)
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
