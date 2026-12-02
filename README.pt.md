@@ -110,7 +110,7 @@ _(English only; not yet translated into this language. Machine translation inten
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE
+Apache-2.0 — ver o ficheiro LICENSE
 
 ## Auditoria
 

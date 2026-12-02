@@ -113,7 +113,7 @@ Descarcă `index.html` și deschide-l în browser: pagina se afișează fără i
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 

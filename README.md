@@ -113,7 +113,7 @@ Download `index.html` and open it in a browser: the page displays without intern
 
 ## License
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Audit
 
