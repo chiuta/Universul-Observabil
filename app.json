@@ -14,8 +14,8 @@
   "storageKeys": [
     "universul-observabil.lang"
   ],
-  "sizeBytes": 1103716,
-  "sha256": "03808b6ea2a977a0200029ccdbe6452899918682c017425b160f74b7b4b36b6b",
+  "sizeBytes": 1133315,
+  "sha256": "d66ae334c7f6233d41ced1e4ea724efe551a067e239bb1c7542e6dba50335308",
   "csp": {
     "present": true,
     "directives": {
@@ -63,6 +63,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -82,6 +83,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -92,5 +94,16 @@
   "selfSerializing": false,
   "bundleKeys": [
     "uo_lang"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 52,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
