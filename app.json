@@ -14,8 +14,8 @@
   "storageKeys": [
     "universul-observabil.lang"
   ],
-  "sizeBytes": 1134930,
-  "sha256": "2b4778d53c023ad6058d3171914d7d43a81660d73cf34b6b2c74a228043c9210",
+  "sizeBytes": 1137368,
+  "sha256": "dac7222cf7e16e4cb69a7ff5c3482adb160d4f20a5dc70c8f12e07b48d86ddf3",
   "csp": {
     "present": true,
     "directives": {
@@ -28,7 +28,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×7",
+      "script-src": "'self' blob: sha256×8",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
