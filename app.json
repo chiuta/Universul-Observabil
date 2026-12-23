@@ -14,8 +14,8 @@
   "storageKeys": [
     "universul-observabil.lang"
   ],
-  "sizeBytes": 1138689,
-  "sha256": "7fafb2447f2aac6cdc6d4bff8085c1f5bc1a900e442b71b4d0b015142a03371f",
+  "sizeBytes": 1138682,
+  "sha256": "0003fce4978e3ac49925beac148c60d91a988131e24523c34c80a6aaadee2b1f",
   "csp": {
     "present": true,
     "directives": {
