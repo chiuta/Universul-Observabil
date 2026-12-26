@@ -5,6 +5,7 @@ Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README
 ## 2.3.1 — 2026-12-26
 
 - Etichetele „vX.Y.Z · N galaxii” ale celor trei aplicații (1D, 2D, 3D) și sursa lor unică `UO_APPS` aduse la versiunile publicate pe 26 decembrie (2.3.0 / 6.4.0 / 2.4.0); rămăseseră la 2.1.9 / 6.2.8 / 2.2.9 (`tests/versions.test.mjs` le verifică față de depozitele vecine).
+- Hash de integritate corectat pe eticheta `<html>`.
 
 ## 2.3.0 — 2026-12-26
 
