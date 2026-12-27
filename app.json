@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "universul-observabil",
   "name": "Observable Universe — 1D · 2D · 3D",
-  "version": "2.3.2",
+  "version": "2.3.3",
   "updated": "2026-12-27",
   "description": "Tripticul interactiv al cosmosului — trei instrumente de explorare a Universului observabil. Catalog mai 2026 (JWST), cosmologie ΛCDM.",
   "egress": [],
@@ -14,8 +14,8 @@
   "storageKeys": [
     "universul-observabil.lang"
   ],
-  "sizeBytes": 1145040,
-  "sha256": "0f5d882b797af867483d15be077d2230dfa13715d287634954626d9cc44ab9ba",
+  "sizeBytes": 1150203,
+  "sha256": "aa9dae28e24d66356fdb75ec925e7efdebb338b8a71b7073f80b65bfe8f10363",
   "csp": {
     "present": true,
     "directives": {
@@ -72,7 +72,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
