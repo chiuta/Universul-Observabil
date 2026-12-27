@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## 2.3.2 — 2026-12-27
+
+- «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
+
 ## 2.3.1 — 2026-12-26
 
 - Etichetele „vX.Y.Z · N galaxii” ale celor trei aplicații (1D, 2D, 3D) și sursa lor unică `UO_APPS` aduse la versiunile publicate pe 26 decembrie (2.3.0 / 6.4.0 / 2.4.0); rămăseseră la 2.1.9 / 6.2.8 / 2.2.9 (`tests/versions.test.mjs` le verifică față de depozitele vecine).
